@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Photos (keep in Google Drive)
+images/
+*.jpg
+*.jpeg
+*.png
+*.heic
+
+# Reconstruction outputs (too big for GitHub)
+*.ply
+*.obj
+*.db
+*.zip
+*.mvs
+sparse/
+dense/
+undistorted/
+depthmaps/
+
+# Mac / Windows junk
+.DS_Store
+Thumbs.db
