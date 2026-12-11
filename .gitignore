@@ -5,12 +5,21 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 
-# Photos (keep in Google Drive)
+# Photos and datasets (kept in Google Drive, not GitHub)
 images/
+datasets/
 *.jpg
 *.jpeg
-*.png
 *.heic
+*.HEIC
+*.JPG
+
+# PNG: ignored everywhere EXCEPT figures for the report
+*.png
+!report/figures/
+!report/figures/*.png
+!evaluation/figures/
+!evaluation/figures/*.png
 
 # Reconstruction outputs (too big for GitHub)
 *.ply
@@ -18,11 +27,27 @@ images/
 *.db
 *.zip
 *.mvs
+*.bin
+*.npz
+*.vis
 sparse/
 dense/
 undistorted/
 depthmaps/
+stereo/
+
+# OpenSfM intermediate files
+exif/
+features/
+matches/
+reports/
+tracks.csv
+reconstruction*.json
+camera_models*.json
+reference_lla.json
+profile.log
 
 # Mac / Windows junk
 .DS_Store
 Thumbs.db
+desktop.ini
