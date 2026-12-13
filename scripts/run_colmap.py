@@ -10,6 +10,7 @@ Or from PowerShell:
     python run_colmap.py --images <folder of JPGs> --workspace <new empty folder>
 
 Front end (the "overlap-robust front end" of the report):
+    --frontend sift       baseline: SIFT + brute-force matching (default)
     --frontend aliked     ALIKED features + LightGlue matching (COLMAP 4.x, needs a
                           build with ONNX; the models download on first use)
     --masks <folder>      per-image masks from make_masks.py (use masks/colmap:
