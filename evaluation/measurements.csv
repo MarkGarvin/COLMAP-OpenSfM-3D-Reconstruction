@@ -1,9 +1,0 @@
-building,feature_id,description,measured_m,repeat_1_m,repeat_2_m,tool,role,photo_filename,notes
-sign,S1,Sign total width at base,,,,tape measure,scale,,
-sign,S2,Sign height ground to top,,,,tape measure,validation,,
-building_1,B1,Main door opening width (inside frame),,,,tape measure,scale,,
-building_1,B2,Main door opening height,,,,tape measure,validation,,
-building_1,B3,Ground-floor window width,,,,tape measure,validation,,
-building_1,B4,Distance between two window edges,,,,tape measure,validation,,
-building_1,B5,Step or stair riser height,,,,tape measure,validation,,
-building_1,B6,Column or pilaster width,,,,tape measure,validation,,

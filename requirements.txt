@@ -1,0 +1,15 @@
+# Host Python packages (Windows, Python 3.10+). COLMAP and OpenSfM themselves are
+# installed as described in SETUP.md; OpenSfM runs in Docker and needs none of these.
+
+# Evaluation (evaluation/*.py) and dataset preparation (scripts/subsample.py)
+numpy>=1.24
+opencv-python>=4.8
+open3d>=0.18
+matplotlib>=3.7
+pillow>=10.0
+
+# Overlap-robust front end (scripts/make_masks.py, scripts/learned_features.py).
+# Install PyTorch with CUDA first, following https://pytorch.org/get-started/locally/
+# (pick your CUDA version), then:
+#   pip install transformers
+#   pip install git+https://github.com/cvg/LightGlue.git

@@ -51,3 +51,7 @@ profile.log
 .DS_Store
 Thumbs.db
 desktop.ini
+
+results/heatmaps/
+__pycache__/
+*.pyc

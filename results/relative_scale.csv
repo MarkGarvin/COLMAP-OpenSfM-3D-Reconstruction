@@ -1,0 +1,4 @@
+run,structure,scale_m_per_unit,span_model_units,n_cameras,unit
+datasets_aai_80overlap_colmap_20261212-151500,aai,0.8160125143838025,12.254714019369327,52,1/10 of camera-path span
+datasets_church_80overlap_colmap_20261212-160036,church,0.8585737527726202,11.647223046018674,27,1/10 of camera-path span
+datasets_wvc_80overlap_colmap_20261213-011239,wvc,0.8147780147044973,12.273281580415235,33,1/10 of camera-path span
