@@ -43,7 +43,7 @@ from pathlib import Path
 # Folder with your photos (JPG). Put an r in front of the quotes. Examples:
 #   r"C:\Users\Garry\Project-Data\datasets\sign\high\images"
 #   r"G:\My Drive\3D-Project\sign\high"     (Google Drive for desktop)
-IMAGE_FOLDER = r"C:\Users\Garry\OpenSfM-CPU\data\berlin\images"
+IMAGE_FOLDER = r"C:\Users\Garry\Project-Data\datasets\church_80overlap"
 
 # Where the results go. None = make a new folder automatically under
 # C:\Users\Garry\Project-Data\runs\  named <photos>_opensfm_<date-time>
