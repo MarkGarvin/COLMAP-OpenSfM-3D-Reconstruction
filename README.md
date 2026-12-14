@@ -43,6 +43,21 @@ Python 3.12 with the packages in `requirements.txt` (NumPy, OpenCV, Open3D,
 Matplotlib; PyTorch and Hugging Face `transformers` for the masks). Tested on an
 RTX 4060 Laptop GPU (8 GB). MeshLab was used to view the models.
 
+## Demo (5–10 minutes)
+
+`demo.py` runs the whole method on five consecutive photos of AAI from the sparse subset (`demo/images`):
+it measures their overlap, makes the semantic masks, runs COLMAP with and without masks, and prints a
+comparison table. Add `--opensfm` to run OpenSfM too (Docker Desktop must be running), and `--dense` for
+dense clouds and meshes.
+
+```powershell
+python demo.py --images demo\images
+python demo.py --images demo\images --opensfm
+```
+
+Output goes to `demo_output\<date-time>\`: `overlap.csv`, mask overlays in `masks\preview\`, one folder per run,
+and `summary.csv` with registered images, sparse points, track length, reprojection error and run time.
+
 ## Reproducing the experiment (PowerShell)
 
 Settings for every run: features and dense stereo at 2400 px, exhaustive

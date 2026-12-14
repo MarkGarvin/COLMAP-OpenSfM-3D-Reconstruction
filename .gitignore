@@ -55,3 +55,8 @@ desktop.ini
 results/heatmaps/
 __pycache__/
 *.pyc
+
+# Demo: keep the five demo photos, ignore demo outputs
+!demo/images/
+!demo/images/*
+demo_output/
