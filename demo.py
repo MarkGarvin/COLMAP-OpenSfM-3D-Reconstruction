@@ -65,6 +65,10 @@ def read_metrics(ws):
         return json.load(f)
 
 
+def rnd(v, nd=2):
+    return round(v, nd) if isinstance(v, (int, float)) else v
+
+
 def fmt(v, nd=2):
     if v is None:
         return "-"
@@ -137,7 +141,7 @@ def main():
         step("4/4  OpenSfM skipped (add --opensfm to run it; needs Docker Desktop)")
 
     step("Results")
-    cols = ["run", "registered", "models", "sparse_points", "track_length", "reproj_px", "dense_points", "time_min"]
+    cols = ["run", "registered", "input_images", "models", "sparse_points", "track_length", "reproj_px", "dense_points", "time_min"]
     rows = []
     for label, ws in runs:
         m = read_metrics(ws)
@@ -146,15 +150,16 @@ def main():
             continue
         rows.append({
             "run": label,
-            "registered": f"{m.get('registered')}/{m.get('n_input')}",
+            "registered": m.get("registered"),
+            "input_images": m.get("n_input"),
             "models": m.get("n_models"),
             "sparse_points": m.get("sparse_points"),
-            "track_length": m.get("mean_track_length"),
-            "reproj_px": m.get("reprojection_error_px_mean"),
+            "track_length": rnd(m.get("mean_track_length")),
+            "reproj_px": rnd(m.get("reprojection_error_px_mean")),
             "dense_points": m.get("dense_points"),
-            "time_min": (m.get("total_time_s") or 0) / 60 if m.get("total_time_s") else None,
+            "time_min": rnd(m["total_time_s"] / 60) if m.get("total_time_s") else None,
         })
-    widths = [16, 11, 7, 14, 13, 10, 13, 9]
+    widths = [16, 12, 14, 8, 15, 14, 11, 14, 9]
     print("".join(c.ljust(w) for c, w in zip(cols, widths)))
     for r in rows:
         print("".join(fmt(r.get(c)).ljust(w) for c, w in zip(cols, widths)))
